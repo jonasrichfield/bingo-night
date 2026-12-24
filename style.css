@@ -69,3 +69,18 @@
 .guest-identity{display:flex;align-items:center;gap:11px;min-width:0}.guest-identity .avatar{width:42px;height:42px}.guest-identity strong{overflow-wrap:anywhere}.claims .guest-identity .avatar{width:36px;height:36px}
 .join-avatar-preview{display:flex;align-items:center;gap:8px;font-size:12px;color:#ffe3a9;margin-top:9px;line-height:1.2}.join-avatar-preview .avatar{width:34px;height:34px}
 @media(max-width:480px){.player-identity{gap:9px}.player-identity .avatar{width:48px;height:48px;border-width:2px}.player-identity h1{font-size:25px}.join-avatar-preview{font-size:11px}}
+
+/* Gift selection and accessible expandable prize previews. */
+.prize-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:10px}
+.gift-option{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 5px;text-align:center;background:#130e18;border:1px solid #b687535f;border-radius:10px;color:#fff0dc;min-width:0}
+.gift-option:hover{border-color:#ffdc97}.gift-option.selected{border-color:#f9d58e;box-shadow:0 0 0 2px #dba65b66;background:#5e3a30}
+.gift-option img{width:min(100%,70px);height:58px;object-fit:contain;border-radius:6px;background:#261922}
+.gift-option strong{font-size:11px;line-height:1.2;white-space:normal;overflow-wrap:anywhere}.gift-option small{font-size:11px;color:#f5d499;font-weight:800}
+.prize-help{font-size:11px;color:#c8aeb0;margin:7px 0}
+.prize-value-row{display:flex;align-items:end;gap:9px;margin-top:10px}.prize-value-row>label:first-child{flex:1;min-width:0}.prize-value-row input[type=number]{max-width:140px;margin-top:5px}.prize-show{display:flex;gap:6px;align-items:center;flex:1;font-size:11px;line-height:1.35;padding-bottom:7px}
+.prize-banner{padding:0;border:0;background:transparent;margin:7px auto 3px;max-width:100%}
+.prize-preview{display:flex;align-items:center;gap:8px;max-width:100%;text-align:left;line-height:1.25;background:#492e28;padding:6px 10px;color:#ffdfa0;border:1px solid #bf995e;border-radius:10px;min-height:48px}
+.prize-preview img{height:40px;width:40px;object-fit:contain;border-radius:6px;background:#241822;flex:none}.prize-preview strong{display:block;font-size:12px;overflow-wrap:anywhere}.prize-preview small{display:block;font-size:11px;color:#f6d39c;margin-top:3px}.prize-preview .expand-hint{font-size:10px;opacity:.8;margin-left:2px}
+.prize-dialog{width:min(92vw,490px);max-height:90vh;overflow:auto;border:1px solid #e1b671;border-radius:20px;background:linear-gradient(145deg,#552232,#241d2b);color:#fff0dc;padding:25px;text-align:center;box-shadow:0 20px 80px #0009}
+.prize-dialog::backdrop{background:#080510d9}.prize-dialog h2{margin:12px 0}.prize-dialog img{display:block;max-width:100%;max-height:53vh;width:auto;height:auto;object-fit:contain;margin:10px auto;border-radius:12px}.prize-close{display:block;margin:0 0 13px auto}.prize-dialog-value{color:#ffdfa0;font-weight:850;font-size:18px;margin:12px 0 4px}.prize-dialog p{margin-bottom:5px}
+@media(max-width:400px){.gift-option img{height:45px}.gift-option strong{font-size:10px}.prize-value-row{gap:7px}.prize-preview img{width:35px;height:35px}.prize-preview{padding:5px 8px}}
