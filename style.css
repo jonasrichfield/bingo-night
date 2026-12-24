@@ -49,3 +49,9 @@
 .cue-card a{font-size:12px;color:#70422c}
 .host-corner>small{color:#d6bdbb;font-size:12px}
 @media(max-width:480px){.hero h1{font-size:51px}.corner-actions button{flex:1 1 auto;min-height:43px;font-size:13px;padding:10px}.host-corner .cue-card{min-height:130px}}
+
+.welcome-joke{margin:22px 0 20px;max-width:395px;padding:13px 15px;border-left:3px solid #e4b66c;border-radius:0 9px 9px 0;background:#130b1566;min-height:112px}
+.hero .welcome-joke .eyebrow{font-size:10px;letter-spacing:.13em}
+.hero .welcome-joke p{font-size:17px;margin:6px 0;line-height:1.35;color:#fff0df}
+.hero .welcome-joke #welcomePunchline{color:#f9d58c;font-weight:750}
+@media(max-width:780px){.welcome-joke{min-height:0;margin:18px 0 20px}.hero .welcome-joke p{font-size:16px}}
