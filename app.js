@@ -10,7 +10,7 @@ const el=(tag,cls,txt)=>{const x=document.createElement(tag);if(cls)x.className=
 const status=(id,txt,ok=false)=>{const x=$(id);x.textContent=txt;x.classList.toggle('ok',ok)};
 function toast(t){$('toast').textContent=t;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,5500)}
 function show(m){mode=m;['landing','host','player','display'].forEach(id=>$(id).hidden=id!==m);$('homeBtn').hidden=m==='landing';window.scrollTo(0,0)}
-function setBall(id,num){const e=$(id), t=ball(num);if(e.textContent!==t){e.textContent=t;e.classList.remove('pulse');void e.offsetWidth;e.classList.add('pulse')}}
+function setBall(id,num){const e=$(id), t=ball(num);if(e.textContent!==t){e.textContent=t;const stage=id==='playerBall'?$('playerDrawStage'):null;if(stage){stage.classList.remove('rolling');void stage.offsetWidth;if(num)stage.classList.add('rolling')}else{e.classList.remove('pulse');void e.offsetWidth;e.classList.add('pulse')}}}
 function board(id,called){const e=$(id);if(!e.children.length)numbers.forEach(n=>e.append(el('span','',ball(n))));const seen=new Set(called);[...e.children].forEach((v,i)=>{v.classList.toggle('hit',seen.has(i+1));v.classList.toggle('last',called.at(-1)===i+1)})}
 function currentRound(){return {round:1,called:[],phase:'lobby',players:{},claims:[],winner:null}}
 function cardUnique(){let card;do{card=makeCard()}while(Object.values(state.players).some(p=>p.card.join()===card.join()));return card}
