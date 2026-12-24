@@ -3,7 +3,9 @@ const groups=[
  ['avatar-01.jpg',['Jonathan','Johnny','John','Jhony','Jhonny','Johnathan','Jonny','Jonathon']],
  ['avatar-02.jpg',['Steph','Stephie','Ste','Stephanie','Stephany','Stefany','Sthefany','Stefanie','Sthephany','Steffany']],
  ['avatar-03.jpg',['Mel','Melissa','Melisa']],
- ['avatar-04.jpg',['Steven Senior','Steven Sr','Dad','Steve','Steve Sr','Steve Senior']]
+ ['avatar-04.jpg',['Steven Senior','Steven Sr','Dad','Steve','Steve Sr','Steve Senior']],
+ ['avatar-05.jpg',['Stevie','Steven jr','dahubby','dababy','stevy','stevey']],
+ ['avatar-06.jpg',['Jonas','j rich','j']]
 ];
 const normalize=name=>String(name||'').trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const aliases=new Map(groups.flatMap(([path,names])=>names.map(n=>[normalize(n),path])));
