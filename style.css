@@ -36,3 +36,16 @@
 .reveal-note{color:#f6d79d;font-weight:800;font-size:14px;margin:8px 0;line-height:1.4}
 .player-draw .draw-stage .bigball{color:#572c32}
 .reveal-note strong{font-size:1.08em}
+
+.hero h1{font-size:clamp(53px,7.1vw,90px);letter-spacing:-.055em}
+.host-corner{grid-column:1/-1;border-color:#d6a56866;background:linear-gradient(135deg,#63303b,#302434 75%)}
+.corner-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.corner-heading h2{margin-top:7px}.corner-private{font-size:11px;font-weight:800;letter-spacing:.1em;border:1px solid #d7ad7670;color:#f8d28e;border-radius:30px;padding:7px 9px;white-space:nowrap}
+.host-corner>p{margin:4px 0 14px}
+.corner-actions{display:flex;flex-wrap:wrap;gap:9px}
+.cue-card{margin:16px 0 9px;padding:16px 18px;border-radius:12px;background:#fff0d4;color:#421722;border-left:5px solid #dca956;min-height:105px}
+.cue-card .eyebrow{color:#80562e;letter-spacing:.1em;font-size:11px}
+.cue-card p{color:#421722;margin:10px 0;font-size:clamp(17px,2.5vw,23px);line-height:1.42;white-space:pre-line;font-family:var(--serif);font-weight:600}
+.cue-card a{font-size:12px;color:#70422c}
+.host-corner>small{color:#d6bdbb;font-size:12px}
+@media(max-width:480px){.hero h1{font-size:51px}.corner-actions button{flex:1 1 auto;min-height:43px;font-size:13px;padding:10px}.host-corner .cue-card{min-height:130px}}
