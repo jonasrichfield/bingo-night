@@ -32,3 +32,7 @@
 .square.marked:not(.free)::after{content:'✓';position:absolute;right:7%;top:4%;font-size:clamp(9px,1.7vw,14px);font-weight:900;color:#d6f9df}
 .square.free{background:#213a4f;color:#fbe2aa}
 @media(max-width:400px){.manual-badge{font-size:9px;letter-spacing:.03em}.cardbar h2{font-size:22px}.drawing .prize-entry button{font-size:12px}}
+
+.reveal-note{color:#f6d79d;font-weight:800;font-size:14px;margin:8px 0;line-height:1.4}
+.player-draw .draw-stage .bigball{color:#572c32}
+.reveal-note strong{font-size:1.08em}
